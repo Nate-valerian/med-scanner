@@ -1,4 +1,4 @@
-import {OhifViewer, OhifViewerModeType} from "@/components";
+import {DicomViewer, DicomViewerModeType} from "@/components";
 
 interface StudyViewerPageProps {
   params: {
@@ -7,13 +7,13 @@ interface StudyViewerPageProps {
   searchParams: {
     dicomUrl?: string;
     seriesId?: string;
-    mode?: OhifViewerModeType;
+    mode?: DicomViewerModeType;
   };
 }
 
 export default async function StudyViewerPage({params, searchParams}: StudyViewerPageProps) {
   return (
-    <OhifViewer
+    <DicomViewer
       dicomUrl={searchParams.dicomUrl}
       studyInstanceUid={params.studyId}
       seriesInstanceUid={searchParams.seriesId}

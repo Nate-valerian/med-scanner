@@ -15,7 +15,7 @@ export * from "./BgCircle";
 export * from "./ImageViewer";
 export * from "./MessageBanner";
 export * from "./SignaturePadDialog";
-export * from "./OhifViewer";
+export * from "./DicomViewer";
 export * from "./SignOutButton";
 export * from "./LinkBehaviour";
 export * from "./AlertResult";

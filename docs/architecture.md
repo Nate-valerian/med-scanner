@@ -9,7 +9,7 @@ The project is divided into the following directories:
 - `backend`: Contains the backend code. Used FastAPI as the web framework and SQLModel as the ORM. Jinja2 is used as the templating engine for email templates.
 - `frontend`: Contains the frontend code. Used Next.js 14 as the frontend framework and Material-UI as the UI library. Auth.js is used for authentication.
 - `ml`: Contains the ML models and integration API.
-- `viewer`: Contains the OHIF viewer. There is also a proxy server to handle the DICOM requests.
+- `viewer`: Contains the DICOM viewer. There is also a proxy server to handle the DICOM requests.
 - `k8s`: Contains the Kubernetes deployment files.
 
 All the directories contain a `README.md` file that explains how to run the code in a local development environment. All applications are containerized using Docker and can be deployed to Kubernetes.
@@ -114,8 +114,8 @@ Read the [AI Interaction](../backend/docs/ai-interaction.md) guide to understand
 
 ## Viewer
 
-The viewer directory contains the OHIF viewer. In the `ohif` directory, contains precompiled OHIF viewer code. Only the `app-config.js` can be modified to change the configuration of the viewer. If you want to add a new extension or add a new functionality to the viewer, you need to clone the OHIF viewer [repository](https://github.com/OHIF/Viewers) and make the changes there. Then build the viewer and copy the compiled code to the `ohif` directory.
-The `express` server is used to serve static files of the OHIF viewer. The `cors-anywhere` package is used to handle the CORS issues and proxy the requests to the PACS server.
+The viewer directory contains the DICOM viewer. The `dicom-viewer` directory contains precompiled viewer code. Only the `app-config.js` can be modified to change the configuration of the viewer. If you want to add a new extension or add a new functionality to the viewer, update the upstream viewer source, build it, and copy the compiled code to the `dicom-viewer` directory.
+The `express` server is used to serve static files of the DICOM viewer. The `cors-anywhere` package is used to handle the CORS issues and proxy the requests to the PACS server.
 
 ## Kubernetes
 

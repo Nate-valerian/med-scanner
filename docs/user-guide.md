@@ -50,7 +50,7 @@ The platform has the following roles:
 After onboarding the healthcare providers and users, they can use the platform to view patients' data and medical images. To search for a particular patient, type Patient ID in the search bar at topbar. It will show the patient DICOM studies and series. Click on the **+** icon to view patient's series associated with the study. Click on **Load in Viewer** button to view the medical images in the viewer.
 ![Patient Page](./images/patient-page-1.jpg)
 
-You will see the OHIF viewer with the patient's medical images. You can use the tools in the viewer to annotate the images. The viewer has tools such as zoom, pan, windowing, and measurement tools. It looks like this:
+You will see the DICOM viewer with the patient's medical images. You can use the tools in the viewer to annotate the images. The viewer has tools such as zoom, pan, windowing, and measurement tools. It looks like this:
 ![Viewer](./images/patient-page-2.jpg)
 
 ### How to analyze the medical images using ML models

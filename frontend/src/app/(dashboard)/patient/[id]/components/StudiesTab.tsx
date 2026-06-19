@@ -17,7 +17,7 @@ import {
 import {DataGridPro, DataGridProProps} from "@mui/x-data-grid-pro";
 import {useTranslations} from "next-intl";
 import useSWR from "swr";
-import {getOhifViewerModes} from "@/components";
+import {getDicomViewerModes} from "@/components";
 import {StudyDto} from "@/core/models";
 import {ApiService} from "@/core/services";
 import {StudySeriesGrid} from "./StudySeriesGrid";
@@ -137,7 +137,7 @@ export function StudiesTab(props: StudiesTabProps) {
                   open={viewerMenuAnchorEl !== null}
                   onClose={handleCloseViewerMenu}
                 >
-                  {getOhifViewerModes(row.modalities).map((viewerMode) => (
+                  {getDicomViewerModes(row.modalities).map((viewerMode) => (
                     <MenuItem key={viewerMode.mode} onClick={handleCloseViewerMenu}>
                       <Link
                         href={`/viewer/${row.studyInstanceUid}?mode=${viewerMode.mode}`}

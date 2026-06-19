@@ -1,6 +1,6 @@
 {
   "name": "viewer",
-  "description": "OHIF viewer with proxy server",
+  "description": "DICOM viewer with proxy server",
   "version": "1.0.0",
   "private": true,
   "author": "Sukhrob Ilyosbekov",

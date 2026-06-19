@@ -1,6 +1,6 @@
 FROM node:22-alpine
 
-# OHIF viewer server
+# DICOM viewer server
 EXPOSE 8002
 
 # Proxy server

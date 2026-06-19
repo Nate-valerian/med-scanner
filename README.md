@@ -8,7 +8,7 @@ The monorepo for the Med Image Scanner app. It contains the following apps/servi
 
 - [Frontend](./frontend/)
 - [Backend](./backend/)
-- [OHIF Viewer](./viewer/)
+- [DICOM Viewer](./viewer/)
 - [AI App](./ai/)
 
 

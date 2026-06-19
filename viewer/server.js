@@ -3,7 +3,7 @@ import express from "express";
 import * as corsProxy from "cors-anywhere";
 
 const app = express();
-const port = process.env.PORT || 8002;
+const port = Number(process.env.PORT || 8002);
 const host = process.env.HOST || "0.0.0.0"
 const corsPort = port + 1;
 
@@ -13,11 +13,11 @@ app.use((req, res, next) => {
   next();
 });
 
-// Serve the OHIF Viewer React app
-app.use(express.static("ohif"));
+// Serve the compiled DICOM viewer app
+app.use(express.static("dicom-viewer"));
 
 app.all("*", (req, res) => {
-  return res.sendFile(path.resolve("ohif", "index.html"));
+  return res.sendFile(path.resolve("dicom-viewer", "index.html"));
 });
 
 app.listen(port, host, () => {

@@ -1,6 +1,6 @@
 import {Box, Button, Divider, Grid, Stack, Typography} from "@mui/material";
 import {auth} from "@/auth";
-import {Banner, MessageBanner, OhifViewer} from "@/components";
+import {Banner, DicomViewer, MessageBanner} from "@/components";
 import {PersonShieldIcon} from "@/components/icons";
 import {UserDto} from "@/core/models";
 import {ApiService} from "@/core/services";
@@ -67,7 +67,7 @@ export default async function ReportPage({params}: ReportPageProps) {
         }}
       >
         <Grid item xs={12} md={6}>
-          <OhifViewer
+          <DicomViewer
             studyInstanceUid={report.studyInstanceUid}
             seriesInstanceUid={report.seriesInstanceUid}
             height="800px"
